@@ -32,12 +32,12 @@
 
 let
   pname = "cursor";
-  version = "3.36.19";
+  version = "3.37.9";
 
   sources = {
     x86_64-linux = fetchurl {
-      url = "https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/linux/x64/Cursor-${version}-x86_64.AppImage";
-      hash = "sha256-bKm8tkyY1FGAZkjw/AToOjiwGbEmIWAeR/BHKQGhjyE=";
+      url = "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/linux/x64/Cursor-${version}-x86_64.AppImage";
+      hash = "sha256-DuXiYeWyuRNItHzyBd5Q7cn/xg7MUuLOY3fogFCQBRo=";
     };
     aarch64-linux = fetchurl {
       url = "https://downloads.cursor.com/production/3a67af7b780e0bfc8d32aefa96b8ff1cb8817f88/linux/arm64/Cursor-${version}-aarch64.AppImage";
